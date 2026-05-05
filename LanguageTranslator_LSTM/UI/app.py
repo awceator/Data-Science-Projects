@@ -6,6 +6,7 @@ import numpy as np
 # Must be the first Streamlit command in the script
 st.set_page_config(page_title="Language Translator", layout="centered")
 
+
 # -------------------
 # Model and Tokenizer Loading
 # -------------------
